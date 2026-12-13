@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 480" width="920" height="480" style="background:#0d1117; font-family:ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+  <rect x="0" y="0" width="920" height="480" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <text x="24" y="30" fill="#e6edf3" font-size="16" font-weight="700">Robinhood / MaxFi Stock Pool Screener · 4-Week Net Return vs. HODL (per $1,000)</text>
+  <text x="24" y="48" fill="#8b949e" font-size="12">Saved screen as of 2026-12-12 23:12 UTC · Solid bar: Net LP $/1k · Outline marker: vs HODL $/1k · Right columns: In-Range % &amp; Pool TVL</text>
+  <text x="32" y="74" fill="#8b949e" font-size="11" font-weight="600">Pool</text>
+  <text x="385.0" y="74" fill="#8b949e" font-size="11" font-weight="600" text-anchor="middle">Net $/1k (Bar) &amp; vs HODL $/1k (Diamond)</text>
+  <text x="690" y="74" fill="#8b949e" font-size="11" font-weight="600" text-anchor="end">Net / $1k</text>
+  <text x="765" y="74" fill="#8b949e" font-size="11" font-weight="600" text-anchor="end">vs HODL</text>
+  <text x="830" y="74" fill="#8b949e" font-size="11" font-weight="600" text-anchor="end">In-Rng</text>
+  <text x="892" y="74" fill="#8b949e" font-size="11" font-weight="600" text-anchor="end">TVL</text>
+  <line x1="385.0" y1="82" x2="385.0" y2="456" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="20" y="84" width="880" height="30" rx="4" fill="#161b22" fill-opacity="0.45"/>
+  <text x="32" y="103" fill="#e6edf3" font-size="12" font-weight="700">AMC</text>
+  <rect x="385.0" y="91" width="27.6" height="15" rx="2" fill="#3fb950" fill-opacity="0.82"/>
+  <polygon points="227.9,93.5 232.9,98.5 227.9,103.5 222.9,98.5" fill="#d29922" stroke="#0d1117" stroke-width="1"/>
+  <text x="690" y="103" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">+6.17</text>
+  <text x="765" y="103" fill="#d29922" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">-35.17</text>
+  <text x="830" y="103" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">66.3%</text>
+  <text x="892" y="103" fill="#8b949e" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">80.4k</text>
+  <text x="32" y="133" fill="#e6edf3" font-size="12" font-weight="700">PLTR</text>
+  <rect x="385.0" y="121" width="132.2" height="15" rx="2" fill="#3fb950" fill-opacity="0.82"/>
+  <polygon points="378.6,123.5 383.6,128.5 378.6,133.5 373.6,128.5" fill="#d29922" stroke="#0d1117" stroke-width="1"/>
+  <text x="690" y="133" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">+29.58</text>
+  <text x="765" y="133" fill="#d29922" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">-1.44</text>
+  <text x="830" y="133" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">72.5%</text>
+  <text x="892" y="133" fill="#8b949e" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">63.4k</text>
+  <rect x="20" y="144" width="880" height="30" rx="4" fill="#161b22" fill-opacity="0.45"/>
+  <text x="32" y="163" fill="#e6edf3" font-size="12" font-weight="700">RBLX/30</text>
+  <rect x="385.0" y="151" width="125.2" height="15" rx="2" fill="#3fb950" fill-opacity="0.82"/>
+  <polygon points="180.7,153.5 185.7,158.5 180.7,163.5 175.7,158.5" fill="#d29922" stroke="#0d1117" stroke-width="1"/>
+  <text x="690" y="163" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">+28.03</text>
+  <text x="765" y="163" fill="#d29922" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">-45.74</text>
+  <text x="830" y="163" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">73.1%</text>
+  <text x="892" y="163" fill="#8b949e" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">27.4k</text>
+  <text x="32" y="193" fill="#e6edf3" font-size="12" font-weight="700">TTWO</text>
+  <rect x="385.0" y="181" width="98.2" height="15" rx="2" fill="#3fb950" fill-opacity="0.82"/>
+  <polygon points="425.1,183.5 430.1,188.5 425.1,193.5 420.1,188.5" fill="#39c5cf" stroke="#0d1117" stroke-width="1"/>
+  <text x="690" y="193" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">+21.98</text>
+  <text x="765" y="193" fill="#39c5cf" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">+8.98</text>
+  <text x="830" y="193" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">75.0%</text>
+  <text x="892" y="193" fill="#8b949e" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">142k</text>
+  <rect x="20" y="204" width="880" height="30" rx="4" fill="#161b22" fill-opacity="0.45"/>
+  <text x="32" y="223" fill="#e6edf3" font-size="12" font-weight="700">AMZN</text>
+  <rect x="385.0" y="211" width="63.8" height="15" rx="2" fill="#3fb950" fill-opacity="0.82"/>
+  <polygon points="445.8,213.5 450.8,218.5 445.8,223.5 440.8,218.5" fill="#39c5cf" stroke="#0d1117" stroke-width="1"/>
+  <text x="690" y="223" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">+14.29</text>
+  <text x="765" y="223" fill="#39c5cf" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">+13.61</text>
+  <text x="830" y="223" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">92.5%</text>
+  <text x="892" y="223" fill="#8b949e" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">537k</text>
+  <text x="32" y="253" fill="#e6edf3" font-size="12" font-weight="700">GLD/5</text>
+  <rect x="385.0" y="241" width="47.9" height="15" rx="2" fill="#3fb950" fill-opacity="0.82"/>
+  <polygon points="397.1,243.5 402.1,248.5 397.1,253.5 392.1,248.5" fill="#39c5cf" stroke="#0d1117" stroke-width="1"/>
+  <text x="690" y="253" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">+10.73</text>
+  <text x="765" y="253" fill="#39c5cf" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">+2.70</text>
+  <text x="830" y="253" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">92.3%</text>
+  <text x="892" y="253" fill="#8b949e" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">227k</text>
+  <rect x="20" y="264" width="880" height="30" rx="4" fill="#161b22" fill-opacity="0.45"/>
+  <text x="32" y="283" fill="#e6edf3" font-size="12" font-weight="700">QQQ</text>
+  <rect x="385.0" y="271" width="47.7" height="15" rx="2" fill="#3fb950" fill-opacity="0.82"/>
+  <polygon points="427.4,273.5 432.4,278.5 427.4,283.5 422.4,278.5" fill="#39c5cf" stroke="#0d1117" stroke-width="1"/>
+  <text x="690" y="283" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">+10.68</text>
+  <text x="765" y="283" fill="#39c5cf" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">+9.49</text>
+  <text x="830" y="283" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">89.7%</text>
+  <text x="892" y="283" fill="#8b949e" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">1.11M</text>
+  <text x="32" y="313" fill="#e6edf3" font-size="12" font-weight="700">GLD/30</text>
+  <rect x="385.0" y="301" width="48.3" height="15" rx="2" fill="#3fb950" fill-opacity="0.82"/>
+  <polygon points="414.4,303.5 419.4,308.5 414.4,313.5 409.4,308.5" fill="#39c5cf" stroke="#0d1117" stroke-width="1"/>
+  <text x="690" y="313" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">+10.82</text>
+  <text x="765" y="313" fill="#39c5cf" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">+6.57</text>
+  <text x="830" y="313" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">93.4%</text>
+  <text x="892" y="313" fill="#8b949e" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">1.52M</text>
+  <rect x="20" y="324" width="880" height="30" rx="4" fill="#161b22" fill-opacity="0.45"/>
+  <text x="32" y="343" fill="#e6edf3" font-size="12" font-weight="700">SPY</text>
+  <rect x="373.9" y="331" width="11.1" height="15" rx="2" fill="#f85149" fill-opacity="0.82"/>
+  <polygon points="388.1,333.5 393.1,338.5 388.1,343.5 383.1,338.5" fill="#39c5cf" stroke="#0d1117" stroke-width="1"/>
+  <text x="690" y="343" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">-2.49</text>
+  <text x="765" y="343" fill="#39c5cf" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">+0.70</text>
+  <text x="830" y="343" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">91.6%</text>
+  <text x="892" y="343" fill="#8b949e" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">59.4k</text>
+  <text x="32" y="373" fill="#e6edf3" font-size="12" font-weight="700">AAPL</text>
+  <rect x="370.3" y="361" width="14.7" height="15" rx="2" fill="#f85149" fill-opacity="0.82"/>
+  <polygon points="404.3,363.5 409.3,368.5 404.3,373.5 399.3,368.5" fill="#39c5cf" stroke="#0d1117" stroke-width="1"/>
+  <text x="690" y="373" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">-3.29</text>
+  <text x="765" y="373" fill="#39c5cf" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">+4.33</text>
+  <text x="830" y="373" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">97.3%</text>
+  <text x="892" y="373" fill="#8b949e" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">86.9k</text>
+  <rect x="20" y="384" width="880" height="30" rx="4" fill="#161b22" fill-opacity="0.45"/>
+  <text x="32" y="403" fill="#e6edf3" font-size="12" font-weight="700">NFLX</text>
+  <rect x="370.3" y="391" width="14.7" height="15" rx="2" fill="#f85149" fill-opacity="0.82"/>
+  <polygon points="335.1,393.5 340.1,398.5 335.1,403.5 330.1,398.5" fill="#d29922" stroke="#0d1117" stroke-width="1"/>
+  <text x="690" y="403" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">-3.30</text>
+  <text x="765" y="403" fill="#d29922" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">-11.16</text>
+  <text x="830" y="403" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">75.4%</text>
+  <text x="892" y="403" fill="#8b949e" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">87.6k</text>
+  <text x="32" y="433" fill="#e6edf3" font-size="12" font-weight="700">SPCX/30</text>
+  <rect x="359.4" y="421" width="25.6" height="15" rx="2" fill="#f85149" fill-opacity="0.82"/>
+  <polygon points="330.5,423.5 335.5,428.5 330.5,433.5 325.5,428.5" fill="#d29922" stroke="#0d1117" stroke-width="1"/>
+  <text x="690" y="433" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">-5.74</text>
+  <text x="765" y="433" fill="#d29922" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">-12.19</text>
+  <text x="830" y="433" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">66.8%</text>
+  <text x="892" y="433" fill="#8b949e" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">909k</text>
+</svg>
