@@ -1,14 +1,49 @@
 site_name: Chrome & Collateral
+site_description: Independent macro and market structure research, delivered as a weekly trace.
+copyright: Copyright &copy; 2026 Chrome & Collateral
 repo_url: https://github.com/FantasticRo/ChromeCollateral
+repo_name: GitHub
 edit_uri: ""
 theme:
-  name: lux
+  name: material
+  custom_dir: overrides
+  language: en
+  font: false
+  icon:
+    logo: material/chip
+    repo: fontawesome/brands/github
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: Day
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: Night
   features:
     - navigation.instant
     - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
     - content.code.copy
     - search.suggest
     - search.highlight
+extra:
+  generator: false
+extra_css:
+  - stylesheets/trace.css
+extra_javascript:
+  - javascripts/trace_rules.js
+  - javascripts/trace.js
 markdown_extensions:
   - admonition
   - toc:
