@@ -1,0 +1,878 @@
+/* ==========================================================================
+   Chrome & Collateral: Trace
+   Tactical cybernetic minimalism. The site reads like a clinical telemetry
+   terminal: obsidian ground, hairline structure, surgical type, accents used
+   sparingly. A one-pixel trace runs down every page; each section is a node
+   on it, and the section being read lights green.
+
+   Night (dark)  [data-md-color-scheme="slate"]    the brief's palette
+   Day (light)   [data-md-color-scheme="default"]  derived from it
+
+   Charts are generated dark SVGs and are never recolored: they sit in
+   hairline frames in both themes.
+   ========================================================================== */
+
+
+/* 1. Fonts: self-hosted, SIL OFL (licenses beside the files) ------------ */
+
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/inter-latin-var.woff2") format("woff2-variations"),
+       url("fonts/inter-latin-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/inter-latin-var-italic.woff2") format("woff2-variations"),
+       url("fonts/inter-latin-var-italic.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("fonts/jetbrains-mono-latin-var.woff2") format("woff2-variations"),
+       url("fonts/jetbrains-mono-latin-var.woff2") format("woff2");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+
+/* 2. Tokens: constant ----------------------------------------------------- */
+
+:root {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --md-text-font: "Inter";
+  --md-code-font: "JetBrains Mono";
+
+  --cc-radius: 2px;     /* everything square-ish: 2px, never pills */
+  --cc-node: 9px;       /* section node on the trace */
+  --cc-node-sm: 5px;    /* asset node on the trace */
+  --cc-tx: 14px;        /* trace x, from the content column's left edge */
+  --cc-pad: 56px;       /* content indent that leaves room for the trace */
+  --cc-gap: 72px;       /* between sections */
+
+  --md-shadow-z1: 0 0 0 transparent;
+  --md-shadow-z2: 0 0 0 transparent;
+  --md-shadow-z3: 0 0 0 transparent;
+}
+
+
+/* 3. Tokens: Night (the brief's palette) -------------------------------- */
+
+[data-md-color-scheme="slate"] {
+  --cc-canvas: #080a0c;           /* deep obsidian ground */
+  --cc-surface: #101419;          /* header, footer, code, status, notices */
+  --cc-surface-glass: rgba(16, 20, 25, 0.82);
+  --cc-line: #1e2631;             /* hairline structure */
+  --cc-tick: #2a3544;             /* branches, control outlines, passed nodes */
+  --cc-ink: #f0f4f8;              /* headings and figures */
+  --cc-body: #d5dce4;             /* running text */
+  --cc-label: #8e9bae;            /* labels, metadata, hollow nodes */
+  --cc-green: #00ff9d;            /* active state, gains */
+  --cc-cyan: #70f3ff;             /* links, routing, telemetry */
+  --cc-red: #ff5d73;              /* losses (added: the brief has none) */
+  --cc-amber: #ffb547;            /* flags and warnings (added) */
+  --cc-cyan-wash: rgba(112, 243, 255, 0.07);
+  --cc-select: rgba(112, 243, 255, 0.24);
+
+  --md-hue: 215;
+  --md-default-bg-color: var(--cc-canvas);
+  --md-default-bg-color--light: rgba(8, 10, 12, 0.54);
+  --md-default-bg-color--lighter: rgba(8, 10, 12, 0.26);
+  --md-default-bg-color--lightest: rgba(8, 10, 12, 0.07);
+  --md-default-fg-color: var(--cc-body);
+  --md-default-fg-color--light: var(--cc-label);
+  --md-default-fg-color--lighter: var(--cc-tick);
+  --md-default-fg-color--lightest: var(--cc-line);
+}
+
+
+/* 4. Tokens: Day (derived; every text color passes 4.5:1) --------------- */
+
+[data-md-color-scheme="default"] {
+  --cc-canvas: #f4f6f8;
+  --cc-surface: #ffffff;
+  --cc-surface-glass: rgba(255, 255, 255, 0.86);
+  --cc-line: #d8dee5;
+  --cc-tick: #a3aebb;
+  --cc-ink: #0a0d10;
+  --cc-body: #27303a;
+  --cc-label: #5a6573;
+  --cc-green: #007a4a;
+  --cc-cyan: #006f7d;
+  --cc-red: #c42b44;
+  --cc-amber: #8a5a00;
+  --cc-cyan-wash: rgba(0, 111, 125, 0.06);
+  --cc-select: rgba(0, 111, 125, 0.18);
+
+  --md-default-bg-color: var(--cc-canvas);
+  --md-default-fg-color: var(--cc-body);
+  --md-default-fg-color--light: var(--cc-label);
+  --md-default-fg-color--lighter: var(--cc-tick);
+  --md-default-fg-color--lightest: var(--cc-line);
+}
+
+
+/* 5. Material mapping, shared ------------------------------------------- */
+
+[data-md-color-scheme] {
+  --md-primary-fg-color: var(--cc-surface);
+  --md-primary-fg-color--light: var(--cc-surface);
+  --md-primary-fg-color--dark: var(--cc-canvas);
+  --md-primary-bg-color: var(--cc-ink);
+  --md-primary-bg-color--light: var(--cc-label);
+  --md-accent-fg-color: var(--cc-ink);
+  --md-accent-fg-color--transparent: var(--cc-cyan-wash);
+  --md-accent-bg-color: var(--cc-canvas);
+  --md-typeset-color: var(--cc-body);
+  --md-typeset-a-color: var(--cc-cyan);
+  --md-typeset-mark-color: var(--cc-select);
+  --md-typeset-table-color: var(--cc-line);
+  --md-typeset-table-color--light: var(--cc-cyan-wash);
+  --md-code-fg-color: var(--cc-cyan);
+  --md-code-bg-color: var(--cc-surface);
+  --md-admonition-fg-color: var(--cc-body);
+  --md-admonition-bg-color: var(--cc-surface);
+  --md-footer-fg-color: var(--cc-ink);
+  --md-footer-fg-color--light: var(--cc-label);
+  --md-footer-fg-color--lighter: var(--cc-label);
+  --md-footer-bg-color: var(--cc-surface);
+  --md-footer-bg-color--dark: var(--cc-canvas);
+}
+
+
+/* 6. Base ---------------------------------------------------------------- */
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+::selection {
+  background: var(--cc-select);
+}
+:focus-visible {
+  outline: 2px solid var(--cc-cyan);
+  outline-offset: 2px;
+}
+.md-typeset {
+  font-size: 0.8rem;
+  line-height: 1.7;
+  color: var(--cc-body);
+}
+.cc-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Micro-labels: uppercase mono, wide tracking, "//" in the routing color */
+.md-typeset .cc-tag {
+  display: block;
+  margin: 0 0 6px;
+  font: 400 11px/1.6 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cc-label);
+}
+.md-typeset .cc-tag b {
+  font-weight: 400;
+  color: var(--cc-cyan);
+}
+
+
+/* 7. Chassis: header, tabs, search, toggle, sidebars ------------------- */
+
+.md-header {
+  background: var(--cc-surface-glass);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  color: var(--cc-ink);
+  box-shadow: inset 0 -1px 0 var(--cc-line);
+}
+.md-header--shadow {
+  box-shadow: inset 0 -1px 0 var(--cc-line);
+}
+.md-header__title {
+  font-weight: 600;
+  font-size: 0.75rem;
+  letter-spacing: 0.01em;
+}
+.md-header__button.md-logo {
+  color: var(--cc-cyan);
+}
+
+/* The theme switch: an outlined button that names the theme you're in */
+.md-header__option label.md-header__button:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  box-sizing: border-box;
+  padding: 0 10px;
+  margin: 0 0.4rem;
+  border: 1px solid var(--cc-tick);
+  border-radius: var(--cc-radius);
+  color: var(--cc-ink);
+}
+.md-header__option label.md-header__button:not([hidden]) svg {
+  width: 16px;
+  height: 16px;
+}
+.md-header__option label.md-header__button:not([hidden])::after {
+  content: "Night";
+  font: 400 11px/1 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+[data-md-color-scheme="default"] .md-header__option label.md-header__button:not([hidden])::after {
+  content: "Day";
+}
+.md-header__option label.md-header__button:not([hidden]):hover {
+  border-color: var(--cc-cyan);
+}
+
+.md-search__form {
+  height: 36px;
+  background: transparent;
+  border: 1px solid var(--cc-line);
+  border-radius: var(--cc-radius);
+  box-shadow: none;
+}
+.md-search__form:hover {
+  background: transparent;
+  border-color: var(--cc-tick);
+}
+.md-search__input {
+  color: var(--cc-ink);
+}
+.md-search__input::placeholder {
+  color: var(--cc-label);
+}
+[data-md-toggle="search"]:checked ~ .md-header .md-search__form {
+  background: var(--cc-surface);
+  border-color: var(--cc-tick);
+}
+
+.md-tabs {
+  background: var(--cc-canvas);
+  color: var(--cc-label);
+  box-shadow: inset 0 -1px 0 var(--cc-line);
+}
+.md-tabs__link {
+  font-size: 0.7rem;
+  opacity: 1;
+  color: var(--cc-label);
+}
+.md-tabs__link:hover,
+.md-tabs__link:focus {
+  color: var(--cc-ink);
+}
+.md-tabs__item--active {
+  box-shadow: inset 0 -1px 0 var(--cc-cyan);
+}
+.md-tabs__item--active .md-tabs__link {
+  color: var(--cc-ink);
+}
+
+.md-nav__title {
+  font: 400 11px/1.6 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cc-label);
+}
+.md-nav__link {
+  color: var(--cc-label);
+}
+/* A section's name in the side navigation reads as a micro-label */
+.md-nav--primary .md-nav__item--section > .md-nav__link {
+  font: 400 11px/1.6 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cc-label);
+}
+.md-nav__link:hover,
+.md-nav__link:focus {
+  color: var(--cc-ink);
+}
+.md-nav__item .md-nav__link--active,
+.md-nav__link--active {
+  color: var(--cc-cyan);
+}
+
+/* Table of contents: a small copy of the trace, nodes per section.
+   Material marks the section in view (--active) and the ones above (--passed). */
+.md-nav--secondary > .md-nav__list {
+  position: relative;
+}
+.md-nav--secondary > .md-nav__list::before {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: 0.9em;
+  bottom: 0.6em;
+  width: 1px;
+  background: var(--cc-line);
+}
+[dir] .md-nav--secondary .md-nav__link {
+  position: relative;
+  padding-left: 20px;
+  color: var(--cc-label);
+}
+.md-nav--secondary .md-nav__link::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.42em;
+  width: 7px;
+  height: 7px;
+  box-sizing: border-box;
+  border: 1px solid var(--cc-label);
+  background: var(--cc-canvas);
+}
+[dir] .md-nav--secondary .md-nav .md-nav__link {
+  padding-left: 32px;
+}
+.md-nav--secondary .md-nav .md-nav__link::before {
+  left: 1px;
+  top: 0.55em;
+  width: 5px;
+  height: 5px;
+}
+.md-nav--secondary .md-nav__link--passed::before {
+  background: var(--cc-tick);
+  border-color: var(--cc-tick);
+}
+.md-nav--secondary .md-nav__link--active {
+  color: var(--cc-ink);
+}
+.md-nav--secondary .md-nav__link--active::before {
+  background: var(--cc-green);
+  border-color: var(--cc-green);
+}
+
+
+/* 8. The trace ----------------------------------------------------------------
+   Drawn as backgrounds on the content column, so it needs no markup: a
+   one-pixel line, a cyan start node, a hollow end node. */
+
+[dir] .md-content__inner {
+  position: relative;
+  padding-left: var(--cc-pad);
+  background-image:
+    linear-gradient(var(--cc-cyan), var(--cc-cyan)),
+    linear-gradient(var(--cc-canvas), var(--cc-canvas)),
+    linear-gradient(var(--cc-label), var(--cc-label)),
+    linear-gradient(var(--cc-line), var(--cc-line));
+  background-size: var(--cc-node) var(--cc-node), 7px 7px, var(--cc-node) var(--cc-node), 1px calc(100% - 24px);
+  background-position:
+    calc(var(--cc-tx) - 4px) 8px,
+    calc(var(--cc-tx) - 3px) calc(100% - 9px),
+    calc(var(--cc-tx) - 4px) calc(100% - 8px),
+    var(--cc-tx) 12px;
+  background-repeat: no-repeat;
+}
+
+
+/* 9. Masthead ------------------------------------------------------------ */
+
+.md-typeset h1 {
+  margin: 0 0 14px;
+  max-width: 24ch;
+  text-wrap: balance;
+  font: 600 40px/1.12 var(--font-sans);
+  letter-spacing: -0.02em;
+  color: var(--cc-ink);
+}
+.md-typeset h1 .headerlink {
+  display: none;
+}
+.md-typeset .cc-tag--mast {
+  margin-bottom: 14px;
+}
+.md-typeset .cc-telemetry {
+  margin: 0 0 1.4em;
+  font: 400 12px/1.6 var(--font-mono);
+  letter-spacing: 0.02em;
+  color: var(--cc-label);
+}
+.md-typeset .cc-telemetry em {
+  font-style: normal;
+}
+
+
+/* 10. Section heads: nodes on the trace ------------------------------------ */
+
+.md-typeset h2 {
+  position: relative;
+  margin: var(--cc-gap) 0 24px;
+  padding-top: 28px;
+  border-top: 1px solid var(--cc-line);
+  font: 500 24px/1.3 var(--font-sans);
+  letter-spacing: -0.01em;
+  color: var(--cc-ink);
+}
+.md-typeset h2::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--cc-tx) - var(--cc-pad) - 4px);
+  top: 32px;
+  width: var(--cc-node);
+  height: var(--cc-node);
+  box-sizing: border-box;
+  border: 1px solid var(--cc-label);
+  background: var(--cc-canvas);
+}
+.md-typeset h2::after {
+  content: "";
+  position: absolute;
+  left: calc(var(--cc-tx) - var(--cc-pad) + 5px);
+  top: 36px;
+  width: calc(var(--cc-pad) - var(--cc-tx) - 17px);
+  height: 1px;
+  background: var(--cc-tick);
+}
+.md-typeset h2[data-cc-active]::before {
+  border-color: var(--cc-green);
+  background: var(--cc-green);
+}
+.md-typeset hr + h2 {
+  border-top: 0;
+  padding-top: 0;
+  margin-top: 32px;
+}
+.md-typeset hr + h2::before { top: 4px; }
+.md-typeset hr + h2::after { top: 8px; }
+
+.md-typeset h3 {
+  position: relative;
+  margin: 40px 0 16px;
+  font: 600 20px/1.35 var(--font-sans);
+  letter-spacing: -0.005em;
+  color: var(--cc-ink);
+}
+.md-typeset h3::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--cc-tx) - var(--cc-pad) - 2px);
+  top: 11px;
+  width: var(--cc-node-sm);
+  height: var(--cc-node-sm);
+  box-sizing: border-box;
+  border: 1px solid var(--cc-label);
+  background: var(--cc-canvas);
+}
+.md-typeset h3::after {
+  content: "";
+  position: absolute;
+  left: calc(var(--cc-tx) - var(--cc-pad) + 3px);
+  top: 13px;
+  width: calc(var(--cc-pad) - var(--cc-tx) - 15px);
+  height: 1px;
+  background: var(--cc-line);
+}
+.md-typeset h4,
+.md-typeset h5,
+.md-typeset h6 {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  color: var(--cc-ink);
+}
+.md-typeset .headerlink {
+  color: var(--cc-tick);
+}
+.md-typeset .headerlink:hover,
+.md-typeset .headerlink:focus,
+.md-typeset :target > .headerlink {
+  color: var(--cc-cyan);
+}
+
+
+/* 11. Quote heads: asset sections ---------------------------------------- */
+
+.md-typeset h3.cc-quote {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 12px;
+  row-gap: 4px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--cc-line);
+}
+.md-typeset .cc-tick {
+  font: 400 11.5px/1 var(--font-mono);
+  letter-spacing: 0.06em;
+  color: var(--cc-label);
+}
+.md-typeset .cc-quote__px {
+  margin-left: auto;
+  font: 400 16px/1.3 var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--cc-ink);
+}
+.md-typeset .cc-quote__chg {
+  font: 400 14px/1.3 var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.md-typeset .cc-quote__win {
+  margin-left: 0.4em;
+  color: var(--cc-label);
+}
+.md-typeset .cc-note {
+  margin: -6px 0 16px;
+  font-size: 14px;
+  font-style: italic;
+  color: var(--cc-label);
+}
+
+.md-typeset .cc-up { color: var(--cc-green); }
+.md-typeset .cc-down { color: var(--cc-red); }
+.md-typeset .cc-flat { color: var(--cc-label); }
+
+
+/* 12. Prose --------------------------------------------------------------- */
+
+.md-typeset > p,
+.md-typeset > ul,
+.md-typeset > ol {
+  max-width: 72ch;
+}
+.md-typeset strong {
+  font-weight: 600;
+  color: var(--cc-ink);
+}
+.md-typeset ul li {
+  margin-bottom: 12px;
+}
+.md-typeset ul > li::marker {
+  color: var(--cc-cyan);
+}
+.md-typeset a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  text-decoration-color: color-mix(in srgb, var(--cc-cyan) 40%, transparent);
+}
+.md-typeset a:hover,
+.md-typeset a:focus {
+  color: var(--cc-ink);
+  text-decoration-color: currentColor;
+}
+.md-typeset a.headerlink,
+.md-typeset .cc-screen {
+  text-decoration: none;
+}
+.md-typeset code {
+  font-family: var(--font-mono);
+  font-size: 0.84em;
+  padding: 1px 5px;
+  border: 1px solid var(--cc-line);
+  border-radius: var(--cc-radius);
+  background: var(--cc-surface);
+  color: var(--cc-cyan);
+}
+.md-typeset pre > code {
+  border: 0;
+}
+[dir] .md-typeset blockquote {
+  margin: 1em 0;
+  padding: 0;
+  border: 0;
+  font: 400 14px/1.6 var(--font-mono);
+  color: var(--cc-label);
+}
+.md-typeset blockquote > :first-child::before {
+  content: "// ";
+  color: var(--cc-cyan);
+}
+.md-typeset hr {
+  border-bottom: 1px solid var(--cc-line);
+}
+
+/* Pipeline status lines, kept as written */
+.md-typeset .cc-status {
+  max-width: none;
+  margin: 0 0 1em;
+  padding: 12px 14px;
+  white-space: pre-line;
+  font: 400 12px/1.6 var(--font-mono);
+  color: var(--cc-label);
+  background: var(--cc-surface);
+  border: 1px solid var(--cc-line);
+  border-radius: var(--cc-radius);
+}
+
+/* The closing calls: an ordered list straight after a section head */
+[dir] .md-typeset h2 + ol {
+  list-style: none;
+  counter-reset: cc-step;
+  max-width: none;
+  margin: 0 0 24px;
+  padding: 0;
+  border-bottom: 1px solid var(--cc-line);
+}
+[dir] .md-typeset h2 + ol > li {
+  counter-increment: cc-step;
+  position: relative;
+  margin: 0;
+  padding: 14px 0 14px 44px;
+  border-top: 1px solid var(--cc-line);
+}
+.md-typeset h2 + ol > li::before {
+  content: counter(cc-step, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 14px;
+  font: 400 13px/1.7 var(--font-mono);
+  color: var(--cc-cyan);
+}
+
+.md-typeset .cc-fineprint {
+  max-width: none;
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid var(--cc-line);
+  font-size: 13px;
+  font-style: italic;
+  color: var(--cc-label);
+}
+
+
+/* 13. Readouts: tables ------------------------------------------------------ */
+
+[dir] .md-typeset__scrollwrap {
+  margin: 24px 0;
+}
+[dir] .md-typeset__table {
+  display: block;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid var(--cc-line);
+  border-bottom: 1px solid var(--cc-line);
+}
+.md-typeset table:not([class]) {
+  display: table;
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+.md-typeset table:not([class]) th {
+  min-width: 0;
+  padding: 10px 10px 10px 0;
+  padding-left: 10px;
+  vertical-align: bottom;
+  background: transparent;
+  border-bottom: 1px solid var(--cc-line);
+  font: 400 10.5px/1.5 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cc-label);
+}
+.md-typeset table:not([class]) td {
+  padding: 10px;
+  vertical-align: top;
+  border-top: 1px solid var(--cc-line);
+  color: var(--cc-body);
+}
+.md-typeset table:not([class]) th:first-child,
+.md-typeset table:not([class]) td:first-child {
+  padding-left: 0;
+}
+.md-typeset table:not([class]) tbody tr:first-child td {
+  border-top: 0;
+}
+.md-typeset table:not([class]) tbody tr:hover {
+  background: var(--cc-cyan-wash);
+  box-shadow: none;
+}
+.md-typeset table:not([class]) td[style*="right"],
+.md-typeset table:not([class]) td[align="right"] {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: var(--cc-ink);
+}
+.md-typeset table:not([class]) td:first-child > strong:only-child {
+  font-weight: 500;
+}
+.md-typeset table:not([class]) .cc-sym {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+.md-typeset table:not([class]) td.cc-up { color: var(--cc-green); }
+.md-typeset table:not([class]) td.cc-down { color: var(--cc-red); }
+.md-typeset table:not([class]) td.cc-nil { color: var(--cc-label); }
+.md-typeset .cc-flag {
+  display: inline-block;
+  padding: 1px 6px;
+  font: 400 11px/1.5 var(--font-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--cc-amber);
+  border: 1px solid currentColor;
+  border-radius: var(--cc-radius);
+}
+
+
+/* 14. Figures: the generated charts ---------------------------------------- */
+
+.md-typeset .cc-fig {
+  margin: 28px 0;
+}
+.md-typeset .cc-screen {
+  display: block;
+  padding: 6px;
+  border: 1px solid var(--cc-line);
+  border-radius: var(--cc-radius);
+  cursor: zoom-in;
+}
+.md-typeset .cc-screen:hover {
+  border-color: var(--cc-tick);
+}
+.md-typeset .cc-screen img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--cc-radius);
+}
+.md-typeset .cc-fig figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin: 10px 0 0;
+  max-width: none;
+  font: 400 11px/1.5 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-align: left;
+  color: var(--cc-label);
+}
+.md-typeset .cc-fig figcaption b {
+  font-weight: 400;
+  color: var(--cc-cyan);
+}
+.md-typeset .cc-fig .cc-alt {
+  letter-spacing: 0;
+}
+
+
+/* 15. Notices (admonitions) ----------------------------------------------- */
+
+.md-typeset .admonition,
+.md-typeset details {
+  border: 1px solid var(--cc-line);
+  border-radius: var(--cc-radius);
+  background: var(--cc-surface);
+  box-shadow: none;
+  font-size: 0.75rem;
+}
+.md-typeset :is(.admonition, details)[class] {
+  border-color: var(--cc-line);
+}
+.md-typeset .admonition-title,
+.md-typeset summary {
+  font: 400 11px/1.6 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cc-ink);
+  border-bottom: 1px solid var(--cc-line);
+}
+.md-typeset :is(.admonition, details)[class] > :is(.admonition-title, summary) {
+  background: transparent;
+}
+.md-typeset :is(.note, .abstract, .summary, .tldr, .info, .todo, .example, .quote, .cite) > :is(.admonition-title, summary)::before { background-color: var(--cc-cyan); }
+.md-typeset :is(.tip, .hint, .important, .success, .check, .done) > :is(.admonition-title, summary)::before { background-color: var(--cc-green); }
+.md-typeset :is(.question, .help, .faq, .warning, .caution, .attention) > :is(.admonition-title, summary)::before { background-color: var(--cc-amber); }
+.md-typeset :is(.failure, .fail, .missing, .danger, .error, .bug) > :is(.admonition-title, summary)::before { background-color: var(--cc-red); }
+
+
+/* 16. Footer and back-to-top ---------------------------------------------- */
+
+.md-footer {
+  border-top: 1px solid var(--cc-line);
+}
+.md-footer__direction {
+  font: 400 11px/1.5 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 1;
+  color: var(--cc-label);
+}
+.md-footer__link:hover,
+.md-footer__link:focus {
+  color: var(--cc-cyan);
+  opacity: 1;
+}
+.md-footer-meta {
+  border-top: 1px solid var(--cc-line);
+}
+.md-copyright {
+  font-size: 0.6rem;
+  color: var(--cc-label);
+}
+.md-top {
+  border: 1px solid var(--cc-tick);
+  border-radius: var(--cc-radius);
+  background: var(--cc-surface);
+  color: var(--cc-ink);
+  box-shadow: none;
+  font: 400 11px/1.6 var(--font-mono);
+  letter-spacing: 0.06em;
+}
+.md-top:hover,
+.md-top:focus {
+  border-color: var(--cc-cyan);
+  background: var(--cc-surface);
+  color: var(--cc-cyan);
+}
+
+
+/* 17. Small screens, print, forced colors ------------------------------ */
+
+@media screen and (max-width: 44.9375em) {
+  :root {
+    --cc-tx: 6px;
+    --cc-pad: 30px;
+    --cc-gap: 56px;
+  }
+  .md-typeset h1 {
+    font-size: 32px;
+  }
+  .md-typeset h2 {
+    font-size: 21px;
+  }
+  .md-typeset h3 {
+    font-size: 18px;
+  }
+}
+@media print {
+  [dir] .md-content__inner {
+    padding-left: 0;
+    background: none;
+  }
+  .md-typeset h2::before,
+  .md-typeset h2::after,
+  .md-typeset h3::before,
+  .md-typeset h3::after {
+    display: none;
+  }
+}
+@media (forced-colors: active) {
+  .md-typeset h2[data-cc-active]::before {
+    background: Highlight;
+  }
+}
