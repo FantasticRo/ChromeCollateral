@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{#
+  Chrome & Collateral (Trace): preload the two faces the first screen needs
+  so headings and figures don't flash in a fallback font.
+#}
+{% block extrahead %}
+  <link rel="preload" href="{{ 'stylesheets/fonts/inter-latin-var.woff2' | url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ 'stylesheets/fonts/jetbrains-mono-latin-var.woff2' | url }}" as="font" type="font/woff2" crossorigin>
+{% endblock %}
