@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 456" width="920" height="456" style="background:#0d1117; font-family:ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+  <rect x="0" y="0" width="920" height="456" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <text x="24" y="30" fill="#e6edf3" font-size="16" font-weight="700">Watchlist Multi-Timeframe Stochastic RSI Matrix (4H · 1D · 1W · 1M)</text>
+  <text x="24" y="48" fill="#8b949e" font-size="12">Green (&#8804;20) = Oversold Reset / Base Building · Red (&#8805;80) = Overbought / Overhead Exhaustion · Arrows = %K Slope</text>
+  <text x="32" y="72" fill="#8b949e" font-size="11" font-weight="600" text-anchor="start">Asset</text>
+  <text x="195" y="72" fill="#8b949e" font-size="11" font-weight="600" text-anchor="end">Spot</text>
+  <text x="285" y="72" fill="#8b949e" font-size="11" font-weight="600" text-anchor="end">Wk Chg</text>
+  <text x="385" y="72" fill="#8b949e" font-size="11" font-weight="600" text-anchor="middle">4-Hour</text>
+  <text x="505" y="72" fill="#8b949e" font-size="11" font-weight="600" text-anchor="middle">Daily</text>
+  <text x="625" y="72" fill="#8b949e" font-size="11" font-weight="600" text-anchor="middle">Weekly</text>
+  <text x="745" y="72" fill="#8b949e" font-size="11" font-weight="600" text-anchor="middle">Monthly</text>
+  <text x="885" y="72" fill="#8b949e" font-size="11" font-weight="600" text-anchor="end">Withstand</text>
+  <rect x="20" y="82" width="880" height="34" rx="4" fill="#161b22" fill-opacity="0.45"/>
+  <rect x="28" y="90" width="24" height="17" rx="3" fill="#58a6ff" fill-opacity="0.18" stroke="#58a6ff" stroke-width="0.7"/>
+  <text x="40" y="102" fill="#58a6ff" font-size="9.5" font-weight="700" text-anchor="middle">CR</text>
+  <text x="60" y="103" fill="#e6edf3" font-size="12.5" font-weight="700">BTC</text>
+  <text x="195" y="103" fill="#e6edf3" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$47,220</text>
+  <text x="285" y="103" fill="#f85149" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">-0.84%</text>
+  <rect x="337" y="87" width="96" height="24" rx="5" fill="#42181c" stroke="#30363d" stroke-width="0.8"/>
+  <text x="385" y="103" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">99 →</text>
+  <rect x="457" y="87" width="96" height="24" rx="5" fill="#42181c" stroke="#30363d" stroke-width="0.8"/>
+  <text x="505" y="103" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">92 ↑</text>
+  <rect x="577" y="87" width="96" height="24" rx="5" fill="#123824" stroke="#30363d" stroke-width="0.8"/>
+  <text x="625" y="103" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">3 ↑</text>
+  <rect x="697" y="87" width="96" height="24" rx="5" fill="#123824" stroke="#30363d" stroke-width="0.8"/>
+  <text x="745" y="103" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">13 ↓</text>
+  <text x="885" y="103" fill="#39c5cf" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$35,890</text>
+  <rect x="28" y="124" width="24" height="17" rx="3" fill="#58a6ff" fill-opacity="0.18" stroke="#58a6ff" stroke-width="0.7"/>
+  <text x="40" y="136" fill="#58a6ff" font-size="9.5" font-weight="700" text-anchor="middle">CR</text>
+  <text x="60" y="137" fill="#e6edf3" font-size="12.5" font-weight="700">ETH</text>
+  <text x="195" y="137" fill="#e6edf3" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$1,563</text>
+  <text x="285" y="137" fill="#3fb950" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">+7.18%</text>
+  <rect x="337" y="121" width="96" height="24" rx="5" fill="#42181c" stroke="#30363d" stroke-width="0.8"/>
+  <text x="385" y="137" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">85 ↓</text>
+  <rect x="457" y="121" width="96" height="24" rx="5" fill="#42181c" stroke="#30363d" stroke-width="0.8"/>
+  <text x="505" y="137" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">100 ↑</text>
+  <rect x="577" y="121" width="96" height="24" rx="5" fill="#123824" stroke="#30363d" stroke-width="0.8"/>
+  <text x="625" y="137" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">7 ↑</text>
+  <rect x="697" y="121" width="96" height="24" rx="5" fill="#123824" stroke="#30363d" stroke-width="0.8"/>
+  <text x="745" y="137" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">20 ↓</text>
+  <text x="885" y="137" fill="#39c5cf" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$1,240</text>
+  <rect x="20" y="150" width="880" height="34" rx="4" fill="#161b22" fill-opacity="0.45"/>
+  <rect x="28" y="158" width="24" height="17" rx="3" fill="#58a6ff" fill-opacity="0.18" stroke="#58a6ff" stroke-width="0.7"/>
+  <text x="40" y="170" fill="#58a6ff" font-size="9.5" font-weight="700" text-anchor="middle">CR</text>
+  <text x="60" y="171" fill="#e6edf3" font-size="12.5" font-weight="700">SOL</text>
+  <text x="195" y="171" fill="#e6edf3" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$60.28</text>
+  <text x="285" y="171" fill="#3fb950" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">+5.57%</text>
+  <rect x="337" y="155" width="96" height="24" rx="5" fill="#42181c" stroke="#30363d" stroke-width="0.8"/>
+  <text x="385" y="171" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">96 ↓</text>
+  <rect x="457" y="155" width="96" height="24" rx="5" fill="#42181c" stroke="#30363d" stroke-width="0.8"/>
+  <text x="505" y="171" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">94 ↑</text>
+  <rect x="577" y="155" width="96" height="24" rx="5" fill="#123824" stroke="#30363d" stroke-width="0.8"/>
+  <text x="625" y="171" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">2 ↑</text>
+  <rect x="697" y="155" width="96" height="24" rx="5" fill="#123824" stroke="#30363d" stroke-width="0.8"/>
+  <text x="745" y="171" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">12 ↓</text>
+  <text x="885" y="171" fill="#39c5cf" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$45.80</text>
+  <rect x="28" y="192" width="24" height="17" rx="3" fill="#58a6ff" fill-opacity="0.18" stroke="#58a6ff" stroke-width="0.7"/>
+  <text x="40" y="204" fill="#58a6ff" font-size="9.5" font-weight="700" text-anchor="middle">CR</text>
+  <text x="60" y="205" fill="#e6edf3" font-size="12.5" font-weight="700">SUI</text>
+  <text x="195" y="205" fill="#e6edf3" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$0.602</text>
+  <text x="285" y="205" fill="#3fb950" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">+4.53%</text>
+  <rect x="337" y="189" width="96" height="24" rx="5" fill="#3b2614" stroke="#30363d" stroke-width="0.8"/>
+  <text x="385" y="205" fill="#d29922" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">69 ↓</text>
+  <rect x="457" y="189" width="96" height="24" rx="5" fill="#42181c" stroke="#30363d" stroke-width="0.8"/>
+  <text x="505" y="205" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">100 ↑</text>
+  <rect x="577" y="189" width="96" height="24" rx="5" fill="#123824" stroke="#30363d" stroke-width="0.8"/>
+  <text x="625" y="205" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">2 ↑</text>
+  <rect x="697" y="189" width="96" height="24" rx="5" fill="#123824" stroke="#30363d" stroke-width="0.8"/>
+  <text x="745" y="205" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">11 ↓</text>
+  <text x="885" y="205" fill="#39c5cf" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$0.5</text>
+  <rect x="20" y="218" width="880" height="34" rx="4" fill="#161b22" fill-opacity="0.45"/>
+  <rect x="28" y="226" width="24" height="17" rx="3" fill="#58a6ff" fill-opacity="0.18" stroke="#58a6ff" stroke-width="0.7"/>
+  <text x="40" y="238" fill="#58a6ff" font-size="9.5" font-weight="700" text-anchor="middle">CR</text>
+  <text x="60" y="239" fill="#e6edf3" font-size="12.5" font-weight="700">AERO</text>
+  <text x="195" y="239" fill="#e6edf3" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$0.4021</text>
+  <text x="285" y="239" fill="#3fb950" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">+18.42%</text>
+  <rect x="337" y="223" width="96" height="24" rx="5" fill="#42181c" stroke="#30363d" stroke-width="0.8"/>
+  <text x="385" y="239" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">100 →</text>
+  <rect x="457" y="223" width="96" height="24" rx="5" fill="#42181c" stroke="#30363d" stroke-width="0.8"/>
+  <text x="505" y="239" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">100 ↑</text>
+  <rect x="577" y="223" width="96" height="24" rx="5" fill="#123824" stroke="#30363d" stroke-width="0.8"/>
+  <text x="625" y="239" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">6 ↑</text>
+  <rect x="697" y="223" width="96" height="24" rx="5" fill="#161b22" stroke="#30363d" stroke-width="0.8"/>
+  <text x="745" y="239" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">36 →</text>
+  <text x="885" y="239" fill="#39c5cf" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$0.278</text>
+  <rect x="28" y="260" width="24" height="17" rx="3" fill="#58a6ff" fill-opacity="0.18" stroke="#58a6ff" stroke-width="0.7"/>
+  <text x="40" y="272" fill="#58a6ff" font-size="9.5" font-weight="700" text-anchor="middle">CR</text>
+  <text x="60" y="273" fill="#e6edf3" font-size="12.5" font-weight="700">BNB</text>
+  <text x="195" y="273" fill="#e6edf3" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$455.70</text>
+  <text x="285" y="273" fill="#3fb950" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">+1.55%</text>
+  <rect x="337" y="257" width="96" height="24" rx="5" fill="#42181c" stroke="#30363d" stroke-width="0.8"/>
+  <text x="385" y="273" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">95 ↓</text>
+  <rect x="457" y="257" width="96" height="24" rx="5" fill="#42181c" stroke="#30363d" stroke-width="0.8"/>
+  <text x="505" y="273" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">98 ↑</text>
+  <rect x="577" y="257" width="96" height="24" rx="5" fill="#123824" stroke="#30363d" stroke-width="0.8"/>
+  <text x="625" y="273" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">1 →</text>
+  <rect x="697" y="257" width="96" height="24" rx="5" fill="#123824" stroke="#30363d" stroke-width="0.8"/>
+  <text x="745" y="273" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">8 ↓</text>
+  <text x="885" y="273" fill="#39c5cf" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$346.30</text>
+  <rect x="20" y="286" width="880" height="34" rx="4" fill="#161b22" fill-opacity="0.45"/>
+  <rect x="28" y="294" width="24" height="17" rx="3" fill="#58a6ff" fill-opacity="0.18" stroke="#58a6ff" stroke-width="0.7"/>
+  <text x="40" y="306" fill="#58a6ff" font-size="9.5" font-weight="700" text-anchor="middle">CR</text>
+  <text x="60" y="307" fill="#e6edf3" font-size="12.5" font-weight="700">CAKE</text>
+  <text x="195" y="307" fill="#e6edf3" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$1.448</text>
+  <text x="285" y="307" fill="#3fb950" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">+5.07%</text>
+  <rect x="337" y="291" width="96" height="24" rx="5" fill="#42181c" stroke="#30363d" stroke-width="0.8"/>
+  <text x="385" y="307" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">89 ↓</text>
+  <rect x="457" y="291" width="96" height="24" rx="5" fill="#42181c" stroke="#30363d" stroke-width="0.8"/>
+  <text x="505" y="307" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">100 ↑</text>
+  <rect x="577" y="291" width="96" height="24" rx="5" fill="#123824" stroke="#30363d" stroke-width="0.8"/>
+  <text x="625" y="307" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">4 ↑</text>
+  <rect x="697" y="291" width="96" height="24" rx="5" fill="#152c24" stroke="#30363d" stroke-width="0.8"/>
+  <text x="745" y="307" fill="#7ee787" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">20 ↓</text>
+  <text x="885" y="307" fill="#39c5cf" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$1.178</text>
+  <rect x="28" y="328" width="24" height="17" rx="3" fill="#bc8cff" fill-opacity="0.18" stroke="#bc8cff" stroke-width="0.7"/>
+  <text x="40" y="340" fill="#bc8cff" font-size="9.5" font-weight="700" text-anchor="middle">EQ</text>
+  <text x="60" y="341" fill="#e6edf3" font-size="12.5" font-weight="700">TSLA</text>
+  <text x="195" y="341" fill="#e6edf3" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$393.33</text>
+  <text x="285" y="341" fill="#3fb950" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">+12.65%</text>
+  <rect x="337" y="325" width="96" height="24" rx="5" fill="#42181c" stroke="#30363d" stroke-width="0.8"/>
+  <text x="385" y="341" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">98 →</text>
+  <rect x="457" y="325" width="96" height="24" rx="5" fill="#161b22" stroke="#30363d" stroke-width="0.8"/>
+  <text x="505" y="341" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">47 ↑</text>
+  <rect x="577" y="325" width="96" height="24" rx="5" fill="#161b22" stroke="#30363d" stroke-width="0.8"/>
+  <text x="625" y="341" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">48 ↓</text>
+  <rect x="697" y="325" width="96" height="24" rx="5" fill="#161b22" stroke="#30363d" stroke-width="0.8"/>
+  <text x="745" y="341" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">44 →</text>
+  <text x="885" y="341" fill="#39c5cf" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$298.90</text>
+  <rect x="20" y="354" width="880" height="34" rx="4" fill="#161b22" fill-opacity="0.45"/>
+  <rect x="28" y="362" width="24" height="17" rx="3" fill="#bc8cff" fill-opacity="0.18" stroke="#bc8cff" stroke-width="0.7"/>
+  <text x="40" y="374" fill="#bc8cff" font-size="9.5" font-weight="700" text-anchor="middle">EQ</text>
+  <text x="60" y="375" fill="#e6edf3" font-size="12.5" font-weight="700">QQQ</text>
+  <text x="195" y="375" fill="#e6edf3" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$677.90</text>
+  <text x="285" y="375" fill="#3fb950" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">+5.83%</text>
+  <rect x="337" y="359" width="96" height="24" rx="5" fill="#42181c" stroke="#30363d" stroke-width="0.8"/>
+  <text x="385" y="375" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">100 →</text>
+  <rect x="457" y="359" width="96" height="24" rx="5" fill="#42181c" stroke="#30363d" stroke-width="0.8"/>
+  <text x="505" y="375" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">81 ↑</text>
+  <rect x="577" y="359" width="96" height="24" rx="5" fill="#161b22" stroke="#30363d" stroke-width="0.8"/>
+  <text x="625" y="375" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">41 ↑</text>
+  <rect x="697" y="359" width="96" height="24" rx="5" fill="#123824" stroke="#30363d" stroke-width="0.8"/>
+  <text x="745" y="375" fill="#3fb950" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">7 ↑</text>
+  <text x="885" y="375" fill="#39c5cf" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$515.20</text>
+  <rect x="28" y="396" width="24" height="17" rx="3" fill="#bc8cff" fill-opacity="0.18" stroke="#bc8cff" stroke-width="0.7"/>
+  <text x="40" y="408" fill="#bc8cff" font-size="9.5" font-weight="700" text-anchor="middle">EQ</text>
+  <text x="60" y="409" fill="#e6edf3" font-size="12.5" font-weight="700">AMZN</text>
+  <text x="195" y="409" fill="#e6edf3" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$264.38</text>
+  <text x="285" y="409" fill="#3fb950" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="end">+4.75%</text>
+  <rect x="337" y="393" width="96" height="24" rx="5" fill="#42181c" stroke="#30363d" stroke-width="0.8"/>
+  <text x="385" y="409" fill="#f85149" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">96 ↓</text>
+  <rect x="457" y="393" width="96" height="24" rx="5" fill="#3b2614" stroke="#30363d" stroke-width="0.8"/>
+  <text x="505" y="409" fill="#d29922" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">67 ↑</text>
+  <rect x="577" y="393" width="96" height="24" rx="5" fill="#3b2614" stroke="#30363d" stroke-width="0.8"/>
+  <text x="625" y="409" fill="#d29922" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">73 ↑</text>
+  <rect x="697" y="393" width="96" height="24" rx="5" fill="#161b22" stroke="#30363d" stroke-width="0.8"/>
+  <text x="745" y="409" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="600" text-anchor="middle">49 ↑</text>
+  <text x="885" y="409" fill="#39c5cf" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">$200.90</text>
+</svg>
